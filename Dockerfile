@@ -1,4 +1,4 @@
-FROM ghost:6.82.0
+FROM ghost:6.83.0
 
 COPY scripts/run.sh /var/lib/ghost/run.sh
 RUN \
